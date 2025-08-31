@@ -1,0 +1,31 @@
+/* Fondo sólido para la tabla */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #fdf8ef; /* Aquí cambias el color de fondo */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+/* Encabezados con color */
+th {
+    background-color: #ff7f50; /* Fondo del encabezado */
+    color: rgb(172, 105, 105);
+    padding: 12px;
+    text-align: center;
+}
+
+/* Filas con color alternado */
+tr:nth-child(even) {
+    background-color: #857058; /* Fondo filas pares */
+}
+
+tr:nth-child(odd) {
+    background-color: #b49462; /* Fondo filas impares */
+}
+
+/* Hover en filas */
+tr:hover {
+    background-color: #ffd699;
+}
